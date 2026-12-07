@@ -233,5 +233,8 @@ Ne pas exposer ces ports sur Internet : réseau local uniquement.
 - L'intégration combine les deux : JMS pour la commande (travail à exécuter une fois), Kafka pour
   l'événement métier (information à diffuser et conserver). Les services ne communiquent jamais
   directement entre eux : ils sont découplés par les brokers.
+  
+## Architecture distribuée réalisée avec JMS (ActiveMQ Artemis) et Apache Kafka
 
+<img width="3000" height="1560" alt="image" src="https://github.com/user-attachments/assets/d8dcccf1-80a2-48ba-805a-1e787fd3b5f6" />
 
