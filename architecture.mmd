@@ -1,0 +1,8 @@
+flowchart LR
+    C[Client] --> OS[Order Service - Java]
+    OS -->|send| Q[(ActiveMQ Artemis: orders.queue)]
+    Q -->|receive| PS[Payment Service: JMS consumer + Kafka producer]
+    PS -->|OrderPaid| K[(Kafka: orders-events, 3 partitions)]
+    K -->|analytics-group| AN[Analytics Service]
+    K -->|notification-group| NO[Notification Service]
+    K -->|reporting-group| RE[Reporting Service]

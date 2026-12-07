@@ -1,0 +1,6 @@
+OrderPublisher.class
+OrderService.class
+OrderSubscriber.class
+OrderConsumer.class
+PaymentService.class
+OrderProducer.class
