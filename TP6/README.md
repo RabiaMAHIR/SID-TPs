@@ -194,7 +194,7 @@ groupe `notification-group` : il reçoit l'événement manqué, car son offset n
 l'événement (tant que la rétention, 7 jours par défaut, n'est pas dépassée). Analytics et Reporting, eux,
 l'ont reçu immédiatement : les groupes sont indépendants.
 
-## Étape 6 – Test distribué (2 ou 3 PC)
+## Étape 6 – Test distribué (2 PC)
 
 1. `ipconfig` sur chaque PC pour relever l'IPv4 (ex. PC 1 = 192.168.1.10).
 2. **Artemis** (PC 1) : dans `broker.xml`, remplacer `localhost` par `0.0.0.0` dans l'acceptor
@@ -234,8 +234,4 @@ Ne pas exposer ces ports sur Internet : réseau local uniquement.
   l'événement métier (information à diffuser et conserver). Les services ne communiquent jamais
   directement entre eux : ils sont découplés par les brokers.
 
-## Livrables restant à produire par le binôme
 
-- [x] Projet Java JMS · [x] Projet Python Kafka · [x] Code du projet final · [x] Schéma d'architecture
-- [ ] Captures d'écran réelles : expériences JMS, expériences Kafka, exécution complète, test distribué
-      (avec une courte explication du comportement observé).
